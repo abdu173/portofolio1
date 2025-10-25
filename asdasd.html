@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0e1015;
+            color: #fff;
+        }
+
+        /* ==== HEADER ==== */
+        header {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header nav a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .header nav a:hover {
+            color: #ffd700;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700;
+            color: #ffd700;
+        }
+
+        /* ==== HERO ==== */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #12161f, #1e2430);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 100px 20px 0;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #ccc;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .btn {
+            background: #ffd700;
+            color: #000;
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #fff;
+        }
+
+        /* ==== ABOUT ==== */
+        .about {
+            padding: 100px 20px;
+            text-align: center;
+            background: #141820;
+        }
+
+        .about h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #ffd700;
+        }
+
+        .about p {
+            color: #ccc;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* ==== SERVICES ==== */
+        .services {
+            padding: 100px 20px;
+            text-align: center;
+            background: #0e1015;
+        }
+
+        .services h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #ffd700;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #191e29;
+            padding: 25px;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.2);
+        }
+
+        .card h3 {
+            color: #ffd700;
+            margin-bottom: 10px;
+        }
+
+        /* ==== FOOTER ==== */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #12161f;
+            color: #888;
+            font-size: 14px;
+        }
+
+        /* ==== ORDER SECTION ==== */
+        .order-section {
+            background: linear-gradient(135deg, #1b1f2a, #11141c);
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .order-section h2 {
+            font-size: 32px;
+            color: #ffd700;
+            margin-bottom: 15px;
+        }
+
+        .order-section p {
+            color: #ccc;
+            font-size: 18px;
+            margin-bottom: 35px;
+        }
+
+        .order-btn {
+            display: inline-block;
+            background: #ffd700;
+            color: #000;
+            padding: 14px 35px;
+            border-radius: 10px;
+            font-weight: 600;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+        }
+
+        .order-btn:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(255, 215, 0, 0.5);
+            background: #fff;
+        }
+    </style>
+    <title>Наша компания</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header" id="header">
+            <a href="#header" class="logo">ITCompany</a>
+            <nav>
+                <a href="#header">Главная</a>
+                <a href="#about">О нас</a>
+                <a href="#footer">Заказать</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Создаём проекты, которые вдохновляют</h1>
+            <p>Мы команда айти-специалистов, готовая реализовать любую вашу идею в жизнь.</p>
+            <a href="#about" class="btn">Узнать больше</a>
+        </section>
+
+        <section id="about" class="about">
+            <h2>О нас</h2>
+            <p>Мы — команда профессиональных разработчиков, дизайнеров и маркетологов.
+                Наш опыт и креатив помогают клиентам достигать успеха в digital-сфере.
+                Мы создаём сайты, приложения и брендовые решения, которые работают на результат.</p>
+        </section>
+
+        <section id="do_work" class="services">
+            <h2>Наши услуги</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Создание сайтов</h3>
+                    <p>Разработка адаптивных, быстрых и красивых сайтов под ключ.</p>
+                </div>
+                <div class="card">
+                    <h3>Мобильные приложения</h3>
+                    <p>Создаём современные приложения для Android и iOS.</p>
+                </div>
+                <div class="card">
+                    <h3>UI/UX Дизайн</h3>
+                    <p>Интерфейсы, которые сочетают эстетику и удобство.</p>
+                </div>
+                <div class="card">
+                    <h3>Поддержка</h3>
+                    <p>Следим за стабильной работой ваших проектов 24/7.</p>
+                </div>
+            </div>
+        </section>
+        <section class="order-section">
+            <h2>Хотите заказать услугу?</h2>
+            <p>Оставьте заявку, и мы свяжемся с вами в ближайшее время!</p>
+            <a href="#footer" class="order-btn">Заказать услугу</a>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>© 2025 ITCompany — Все права защищены</p>
+    </footer>
+
+    <script src="script.js">
+        // Добавим лёгкий эффект при прокрутке
+        window.addEventListener('scroll', () => {
+            document.querySelector('header').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+    </script>
+</body>
+
+</html>
